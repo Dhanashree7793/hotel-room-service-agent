@@ -1,5 +1,12 @@
 Hotel Room Service Order Agent
 
+## 🎥 Demo Video (Loom Recording)
+
+Watch the full walkthrough of the project here:
+
+Link :  https://www.loom.com/share/27179075bb494f1c9c7eb2f3bfd3b330
+
+
 AI Engineer Assignment — 2025
 
 This project implements an intelligent Room Service Order Agent that understands natural language orders, resolves ambiguity, handles dietary restrictions, checks menu availability, retains conversational context, and manages realistic hotel room service workflows using FastAPI + Gemini + MongoDB.
@@ -215,3 +222,4 @@ Then email the link to the interview team.
 
 Dhanashree Meshram
 AI/ML Engineer — Assignment Project
+
