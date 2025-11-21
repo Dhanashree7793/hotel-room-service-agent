@@ -29,7 +29,7 @@ Pydantic (request validation)
 
 dotenv (environment variables)
 
-## 2. Key Features (As Required in Assignment)
+## 2. Key Features 
 Natural language order processing
 
 Uses Gemini LLM to interpret user messages.
@@ -177,49 +177,22 @@ ambiguous query
 
 unavailable item
 
-## 9. Video Demonstration Guide (5–7 minutes)
+### How to Run Locally
 
-Your submission video must show:
-
-🔹 1. Project folder structure
-🔹 2. Running MongoDB (mongosh)
-🔹 3. Menu & guest documents in DB
-🔹 4. Running FastAPI
-🔹 5. Swagger UI
-🔹 6. 4 conversation flows
-🔹 7. Explanation of:
-
-dietary handling
-
-ambiguity resolution
-
-constraint checks
-
-context retention
-
-Gemini integration
-
-## 10. Submission
-
-Upload your project to GitHub:
-
-hotel-room-service-agent
-
-
-Include:
-
-source code
-
-design_doc.md
-
-conversation_flows.md
-
-video.mp4 (compressed)
-
-Then email the link to the interview team.
+1. Create a virtual environment  
+   python -m venv .venv
+2. Activate  
+   .venv\Scripts\activate
+3. Install requirements  
+   pip install -r requirements.txt
+4. Seed database  
+   python db_seed.py
+5. Run API  
+   uvicorn app:app --reload
 
 ## 11. Author
 
 Dhanashree Meshram
 AI/ML Engineer — Assignment Project
+
 
